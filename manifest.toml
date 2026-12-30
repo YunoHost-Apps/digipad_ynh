@@ -8,7 +8,7 @@ name = "Digipad"
 description.en = "Create multimedia collaborative walls"
 description.fr = "Créer des murs collaboratifs multimédias"
 
-version = "1.6.4~ynh1"
+version = "1.6.6~ynh1"
 
 maintainers = ["mrflos"]
 
@@ -78,8 +78,8 @@ ram.runtime = "300M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://codeberg.org/ladigitale/digipad/archive/1.6.4.tar.gz"
-    sha256 = "4123aa9e8ba39b2ccaa74f13816f3d506c82ab57bd97378ec409eb12635d5526"
+    url = "https://codeberg.org/ladigitale/digipad/archive/1.6.6.tar.gz"
+    sha256 = "ee7ad60e4138261b76538bd25a4268ad2d1d6e962389894530961741774b3276"
     autoupdate.strategy = "latest_forgejo_tag"
 
     [resources.system_user]
